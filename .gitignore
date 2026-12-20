@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local vector DB (rebuilt from the "Indexation" tab)
+chroma_image_db/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

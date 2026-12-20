@@ -1,0 +1,16 @@
+[project]
+name = "mon-projet-multimodal"
+version = "0.1.0"
+description = "Local multimodal RAG: search car images with CLIP + ChromaDB, then answer with LLaVA (Ollama)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.8",
+    "langchain>=1.2.15",
+    "langchain-core>=1.3.2",
+    "langchain-ollama>=1.1.0",
+    "open-clip-torch>=3.3.0",
+    "pillow>=12.2.0",
+    "sentence-transformers>=5.4.1",
+    "streamlit>=1.56.0",
+]
